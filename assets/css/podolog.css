@@ -21,3 +21,10 @@
 .pd-pasek p{margin:0 auto}
 @media(min-width:640px){.pd-lista{grid-template-columns:1fr 1fr}}
 @media(min-width:992px){.pd-uklad{grid-template-columns:1.25fr 1fr}.pd-lista{grid-template-columns:repeat(3,1fr)}}
+.pd h1,.pd-imie{color:#676c58;font-weight:700;margin:0 0 1.25rem}
+.pd-start{padding-top:9rem}
+.pd-pytania{display:grid;gap:1.75rem 4rem;margin-top:1.5rem}
+.pd-pytania h3{color:#676c58;font-size:1.25rem;font-weight:700;line-height:1.3;margin:0 0 .5rem}
+.pd-pytania p{margin:0}
+@media(min-width:768px){.pd-pytania{grid-template-columns:1fr 1fr}}
+.pd-start .animate__animated,.pd-start .hidden{animation:none;opacity:1;visibility:visible}
