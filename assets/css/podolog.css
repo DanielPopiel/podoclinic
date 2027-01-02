@@ -28,3 +28,7 @@
 .pd-pytania p{margin:0}
 @media(min-width:768px){.pd-pytania{grid-template-columns:1fr 1fr}}
 .pd-start .animate__animated,.pd-start .hidden{animation:none;opacity:1;visibility:visible}
+/* Telefon: stopka była o 4 px szersza od ekranu (wiersz -16px, kontener tylko 12px) */
+.footer1 .container>.row{margin-left:-12px;margin-right:-12px}
+/* O mnie: pasek certyfikatów był o 16 px szerszy od okna na komputerze */
+#slider04-31{overflow-x:clip}
